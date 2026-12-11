@@ -64,7 +64,6 @@ Después de cada sentencia DDL y DML, el script incluye una consulta de **verifi
 2. Ejecutar el script completo **una sola vez** sobre una base limpia (botón ⚡). El orden ya es DDL → DML → DQL.
 3. Para volver a ejecutarlo, borrar antes la base: `DROP DATABASE TiendaTecnologiaBD;`
 
-> **Nota sobre el modo seguro de Workbench:** Workbench trae activo `SQL_SAFE_UPDATES`, que bloquea los `UPDATE` y `DELETE` cuyo `WHERE` no usa la clave primaria (Error 1175). Como los ejercicios 7 a 9 filtran por `NombreProducto`, el script lo desactiva solo para esas tres sentencias y lo vuelve a activar enseguida.
 
 ## Autor
 
