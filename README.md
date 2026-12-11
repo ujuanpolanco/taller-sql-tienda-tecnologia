@@ -64,7 +64,6 @@ Después de cada sentencia DDL y DML, el script incluye una consulta de **verifi
 2. Ejecutar el script completo **una sola vez** sobre una base limpia (botón ⚡). El orden ya es DDL → DML → DQL.
 3. Para volver a ejecutarlo, borrar antes la base: `DROP DATABASE TiendaTecnologiaBD;`
 
-
 ## Autor
 
 ujuanpolanco
